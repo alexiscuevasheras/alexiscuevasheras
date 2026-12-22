@@ -11,6 +11,11 @@ Estudiante de doble titulación en Ciencia de la Computación y Matemáticas Apl
 
 ---
 
+### Proyecto Destacado
+* **[Stuff+ ajustado por altitud](https://github.com/alexiscuevasheras/stuff-plus-altitud):** Modelos de calidad de pitcheo para la Liga Mexicana de Béisbol que separan el talento del pitcher del efecto de la altitud de la CDMX. Proyecto en equipo para el ISAC Hackathon 2026 · Diablos Rojos, con XGBoost y validación fuera de muestra.
+
+---
+
 ### Tech Stack
 
 | Categoría | Tecnologías |
